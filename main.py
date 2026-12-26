@@ -6,8 +6,8 @@ import string
 import sys
 
 ENTRY_TEXT = (
-    "I survived a hundred drizzles for you, but that storm demanded my "
-    "resignation and I signed it inside out."
+    "After a hundred drizzles, the gust at the 7:42 bus stop demanded my "
+    "resignation, so I signed it the only way an umbrella can: inside out."
 )
 
 

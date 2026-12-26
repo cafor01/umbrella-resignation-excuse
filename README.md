@@ -4,7 +4,7 @@
 
 # Umbrella Resignation Excuse
 
-> I survived a hundred drizzles for you, but that storm demanded my resignation and I signed it inside out.
+> After a hundred drizzles, the gust at the 7:42 bus stop demanded my resignation, so I signed it the only way an umbrella can: inside out.
 
 ## Run
 
@@ -22,4 +22,4 @@ No dependencies beyond the Python standard library.
 
 ## Design note
 
-The entry gives the umbrella a worker's grievance: a hundred drizzles of loyal service, then one storm that overstepped, answered with a resignation "signed inside out." The bureaucratic word "resignation" makes the flip sound almost reasonable, while "inside out" turns the excuse back into the physical accident. The seed was kept after comparing twelve fresh angles because its conceit is the most specific to an umbrella and its punchline lands without a follow-up clause.
+The umbrella speaks for itself: after a hundred uneventful drizzles, one gust at the 7:42 bus stop is framed as a boss who overstepped, and the flip becomes a resignation "signed the only way an umbrella can: inside out." Naming the umbrella outright fixes who is talking, the timestamped bus stop grounds the excuse in an ordinary commuter morning, and the colon lets the punchline land on the physical image with no trailing explanation.
